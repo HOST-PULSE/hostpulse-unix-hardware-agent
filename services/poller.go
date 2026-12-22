@@ -242,8 +242,7 @@ func sendRequest(url string, jsonData []byte, workerName string, token string) {
 	req.Header.Set("X-Agent-Type", "agent_hardware_unix")
 	req.Header.Set("X-Agent-Token", token)
 
-	client := &http.Client{Timeout: 4 * time.Second}
-	resp, err := client.Do(req)
+	resp, err := DoRequest(req, 4*time.Second)
 	if err != nil {
 		fmt.Printf(" [❌ %s ERROR] Не удалось отправить данные: %v\n", workerName, err)
 		return

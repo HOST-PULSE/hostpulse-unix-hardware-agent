@@ -137,7 +137,7 @@ mkdir -p "$ENV_DIR"
 
 # Перехватываем переменные из однострочной команды, если их нет — ставим безопасные дефолты
 if [ -z "$HOSTPULSE_HARDWARE_URL" ]; then
-    HOSTPULSE_HARDWARE_URL="https://zedform.kz"
+    HOSTPULSE_HARDWARE_URL="https://hostpulse.link"
 fi
 
 if [ -z "$HOSTPULSE_TOKEN" ]; then
